@@ -1,0 +1,12 @@
+slprj/
+*.slxc
+*_ert_rtw/
+*_grt_rtw/
+*.exe
+*.obj
+*.o
+*.a
+*.so
+*.dll
+Thumbs.db
+.DS_Store

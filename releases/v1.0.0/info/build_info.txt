@@ -1,0 +1,12 @@
+model: jetRacer
+versionTag: v1.0.0
+timestamp: 19-Jan-2026 18:30:51
+source_code_dir: E:\JetRacerRepo\jetRacer_ert_rtw
+copied_files:
+ - jetRacer.cpp
+ - jetRacer.h
+ - jetRacer_data.cpp
+ - jetRacer_private.h
+ - jetRacer_types.h
+ - rtwtypes.h
+ - ert_main.cpp
